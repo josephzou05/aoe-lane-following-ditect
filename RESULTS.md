@@ -18,7 +18,7 @@ The audit keeps signed speed commands, including reverse commands. Frame timesta
 
 ## Training run
 
-| Metric |
+| Metric | Value |
 |---|---:|
 | Steering MAE (rad) | 0.0326 |
 | Steering RMSE (rad) | 0.0416 |
